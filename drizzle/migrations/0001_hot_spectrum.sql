@@ -1,0 +1,1 @@
+ALTER TABLE `notes` MODIFY COLUMN `id` int NOT NULL;
